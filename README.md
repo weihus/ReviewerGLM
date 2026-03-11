@@ -1,6 +1,7 @@
 # ReviewerGLM (Thinking like a Reviewer: Chain-of-Thought Reasoning for Anomaly Detection in Citation Networks)
 
 ## Project structure
+```text
 ├── configs/ # Configuration Management
 ├── data/ # Data loading and preprocessing
 ├── models/ # Model training, detection, case analysis
@@ -10,7 +11,7 @@
 ├── scripts/ # Executed script
 ├── outputs/ # Output result
 └── requirements.txt 
-
+```
 ## 🚀 Quick start
 
 ### 1. Environmental setup
@@ -28,7 +29,7 @@ pip install -r requirements.txt
 ### 2. Data Preparation
 Download the datasets [here](https://drive.google.com/drive/folders/1Suws6A-v0jBQpKeMphD0CEgxBjK-72AC?usp=sharing), unzip and move it to ./data
 
-
+```text
 data/
 ├── cora/
 │   └── cora.pt
@@ -36,7 +37,7 @@ data/
 │   ├── citeseer.mat
 │   └── citeseer.csv
 └── ...
-
+```
 
 ### 3. Training and Evaluation
 **Run with default settings**
